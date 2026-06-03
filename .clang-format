@@ -1,0 +1,13 @@
+BasedOnStyle: Google
+UseTab: Always
+IndentWidth: 4
+TabWidth: 4
+ColumnLimit: 100
+AllowShortIfStatementsOnASingleLine: AllIfsAndElse
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortBlocksOnASingleLine: Empty
+BreakBeforeBraces: Attach
+SpaceAfterCStyleCast: false
+SpacesInParentheses: false
+PointerAlignment: Left
+ReferenceAlignment: Left

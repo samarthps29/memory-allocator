@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/Users/samarthpratapsingh/Development/learning/memory-allocator/build",
+  "command": "/usr/bin/clang++  -I/Users/samarthpratapsingh/Development/learning/memory-allocator/include -g -std=gnu++20 -arch arm64 -o CMakeFiles/memory-allocator.dir/src/allocator.cpp.o -c /Users/samarthpratapsingh/Development/learning/memory-allocator/src/allocator.cpp",
+  "file": "/Users/samarthpratapsingh/Development/learning/memory-allocator/src/allocator.cpp",
+  "output": "CMakeFiles/memory-allocator.dir/src/allocator.cpp.o"
+},
+{
+  "directory": "/Users/samarthpratapsingh/Development/learning/memory-allocator/build",
+  "command": "/usr/bin/clang++  -I/Users/samarthpratapsingh/Development/learning/memory-allocator/include -g -std=gnu++20 -arch arm64 -o CMakeFiles/memory-allocator.dir/src/main.cpp.o -c /Users/samarthpratapsingh/Development/learning/memory-allocator/src/main.cpp",
+  "file": "/Users/samarthpratapsingh/Development/learning/memory-allocator/src/main.cpp",
+  "output": "CMakeFiles/memory-allocator.dir/src/main.cpp.o"
+}
+]
